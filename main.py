@@ -74,7 +74,7 @@ penup()
 # tree silhoutte
 color("#000000")
 
-goto(-130, -40)
+goto(-150, -40)
 pendown()
 left(90)
 def branch(branch_len):
@@ -90,7 +90,7 @@ def branch(branch_len):
 
 branch(40)
 
-goto(130, -40)
+goto(150, -40)
 pendown()
 def branch(branch_len):
     if branch_len > 10:
